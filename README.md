@@ -4,6 +4,27 @@ PhysioApp connects the exercise plan a physiotherapist assigns with the sessions
 
 **Private development project** · [System architecture](docs/architecture.md) · [API map](#api-map) · [Local setup](#local-setup)
 
+## Doctor workspace
+
+[![Doctor dashboard showing the test caseload and recent activity](docs/screens/dashboard.svg)](docs/doctor-portal.md)
+
+The dashboard brings patient progress, recent activity and follow-up actions into one view. The screenshots use test accounts. The active plan count is a demo metric.
+
+[**Explore all eight screens**](docs/doctor-portal.md) · [Exercise library](docs/doctor-portal.md#4-exercise-library) · [Treatment planner](docs/doctor-portal.md#5-treatment-planner)
+
+<details>
+<summary>Preview exercise assignment and weekly planning</summary>
+
+### Exercise library
+
+![Exercise cards with video previews and assignment actions](docs/screens/exercises.svg)
+
+### Treatment planner
+
+![Weekly treatment plan with a patient selector and date range](docs/screens/planner.svg)
+
+</details>
+
 ## A treatment cycle
 
 1. **Plan** — The doctor selects a patient, chooses exercises and assigns sets, repetitions or duration and rest intervals.
@@ -16,7 +37,7 @@ The [doctor workspace](frontend/src/pages/doctor), [patient portal](frontend/src
 
 ![React, TypeScript, Vite, Node.js, Express and MySQL](https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,mysql&theme=dark)
 
-The client uses TypeScript and React components. The backend specifies Node.js 24.x and Express 5. Its dependencies include mysql2, the Supabase client, Multer, FFmpeg and FFprobe. The active database and media provider depend on configuration.
+The frontend uses React 18, TypeScript, React Router, Tailwind CSS and Vite. Capacitor provides the Android integration. The backend specifies Node.js 24.x and Express 5. Its dependencies include mysql2, the Supabase client, Multer, FFmpeg and FFprobe. The active database and media provider depend on configuration.
 
 ## API map
 
@@ -51,14 +72,15 @@ Check `GET /api/health` on the configured port. Verify database connectivity sep
 
 ### Frontend
 
-Open another terminal at the project root. List the scripts declared by the frontend package.
+Open a second PowerShell terminal at the project root. Check the [API client](frontend/src/services/api.ts) for the backend address and allow the frontend origin on the API server.
 
 ```powershell
 Set-Location frontend
-npm run
+if (Test-Path package-lock.json) { npm ci } else { npm install }
+npm run dev
 ```
 
-Use the package manager indicated by the frontend lockfile. Check the [API client](frontend/src/services/api.ts) for the backend address and include the development origin in the server's allowed origins. Use the development script listed by the package.
+Open the local URL printed by Vite. Run `npm run typecheck` for TypeScript checks and `npm run build` for a production build.
 
 ## Planned work
 
