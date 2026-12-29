@@ -25,6 +25,20 @@ The dashboard brings patient progress, recent activity and follow-up actions int
 
 </details>
 
+## Patient portal
+
+Patients can check today’s exercises, browse the schedule by date and review weekly or monthly completion. This test account has no assignments yet.
+
+<p align="center">
+  <a href="docs/patient/login.webp"><img src="docs/patient/login.webp" width="30%" alt="Patient sign-in"></a>
+  &nbsp;
+  <a href="docs/patient/schedule.webp"><img src="docs/patient/schedule.webp" width="30%" alt="Daily exercise schedule"></a>
+  &nbsp;
+  <a href="docs/patient/progress.webp"><img src="docs/patient/progress.webp" width="30%" alt="Weekly exercise completion"></a>
+</p>
+
+[**Explore all four patient screens**](docs/patient-portal.md)
+
 ## A treatment cycle
 
 1. **Plan** — The doctor selects a patient, chooses exercises and assigns sets, repetitions or duration and rest intervals.
