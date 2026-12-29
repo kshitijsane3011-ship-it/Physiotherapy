@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Environment & sensitive credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+credentials*.json
+service-account*.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.jks
+*.keystore
+
+# Dependencies
+node_modules/
+
+# Storage and patient data
+storage/
+certs/
+*.sql
+*.log
+*.mp4
+*.mov
+*.webm
+*.apk
+*.aab
+
+# Backup files
+*.bak
+*.bak.*
+
+# Build files
+dist/
+build/
+.gradle/
+local.properties
+.idea/
+
+# Local test and setup scripts
+backend/scripts/
+backend/testCloud.js
+backend/testStorage.js
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Project archives and old backups
+*.zip
+*.rar
+*.7z
+src_backup_*/
+frontend-code.txt
+backend-integration.txt
+
+# Local exports
+*.dump
+*.tar
+*.gz
+
+# Development notes and designs
+/design/
+/assets/
+
+# Old source backups
+*.backup-*

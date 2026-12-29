@@ -1,0 +1,261 @@
+/* Scoped Design System Tokens for PhysioApp
+ * Preserves the separate Doctor Portal and Patient Application themes
+ * exported from Google Stitch without class or variable collisions.
+ */
+
+:root,
+[data-portal='doctor'] {
+  /* Brand & Semantic Colors (space-separated RGB for Tailwind alpha support) */
+  --pa-primary: 0 21 42;                     /* #00152A */
+  --pa-on-primary: 255 255 255;              /* #FFFFFF */
+  --pa-primary-container: 16 42 67;          /* #102A43 */
+  --pa-on-primary-container: 209 228 255;    /* #D1E4FF */
+
+  --pa-secondary: 0 106 97;                  /* #006A61 */
+  --pa-on-secondary: 255 255 255;            /* #FFFFFF */
+  --pa-secondary-container: 134 242 228;     /* #86F2E4 */
+  --pa-on-secondary-container: 0 77 69;      /* #004D45 */
+
+  --pa-tertiary: 32 17 0;                    /* #201100 */
+  --pa-on-tertiary: 255 255 255;             /* #FFFFFF */
+  --pa-tertiary-container: 59 36 0;          /* #3B2400 */
+  --pa-on-tertiary-container: 255 238 220;   /* #FFEEDC */
+
+  --pa-error: 186 26 26;                     /* #BA1A1A */
+  --pa-on-error: 255 255 255;                /* #FFFFFF */
+  --pa-error-container: 255 218 214;         /* #FFDAD6 */
+  --pa-on-error-container: 147 0 10;         /* #93000A */
+
+  --pa-success: 21 128 61;                   /* #15803D */
+  --pa-on-success: 255 255 255;              /* #FFFFFF */
+  --pa-success-container: 220 252 231;       /* #DCFCE7 */
+  --pa-on-success-container: 20 83 45;       /* #14532D */
+
+  --pa-warning: 180 83 9;                    /* #B45309 */
+  --pa-on-warning: 255 255 255;              /* #FFFFFF */
+  --pa-warning-container: 254 243 199;       /* #FEF3C7 */
+  --pa-on-warning-container: 120 53 15;      /* #78350F */
+
+  --pa-teal-soft: 230 244 241;               /* #E6F4F1 */
+  --pa-on-teal-soft: 0 77 69;                /* #004D45 */
+  --pa-navy-soft: 233 241 255;               /* #E9F1FF */
+  --pa-on-navy-soft: 15 41 66;               /* #0F2942 */
+
+  /* Surfaces & Neutrals */
+  --pa-background: 244 245 247;              /* #F4F5F7 */
+  --pa-on-background: 27 28 30;              /* #1B1C1E */
+  --pa-surface: 250 249 251;                 /* #FAF9FB */
+  --pa-surface-dim: 219 217 220;             /* #DBD9DC */
+  --pa-surface-bright: 255 255 255;          /* #FFFFFF */
+  --pa-surface-container-lowest: 255 255 255;/* #FFFFFF */
+  --pa-surface-container-low: 244 243 245;   /* #F4F3F5 */
+  --pa-surface-container: 239 237 240;       /* #EFEDF0 */
+  --pa-surface-container-high: 233 232 234;  /* #E9E8EA */
+  --pa-surface-container-highest: 227 226 228;/* #E3E2E4 */
+  --pa-on-surface: 27 28 30;                 /* #1B1C1E */
+  --pa-surface-variant: 224 226 234;         /* #E0E2EA */
+  --pa-on-surface-variant: 67 71 77;         /* #43474D */
+  --pa-outline: 116 119 126;                 /* #74777E */
+  --pa-outline-variant: 216 220 227;         /* #D8DCE3 */
+  --pa-inverse-surface: 47 48 50;            /* #2F3032 */
+  --pa-inverse-on-surface: 242 240 243;      /* #F2F0F3 */
+  --pa-inverse-primary: 176 201 232;         /* #B0C9E8 */
+  --pa-shadow: 0 0 0;
+  --pa-scrim: 0 0 0;
+
+  /* Typography */
+  --pa-font-display: 'Red Hat Display', sans-serif;
+  --pa-font-headline: 'Red Hat Display', sans-serif;
+  --pa-font-title: 'Commissioner', sans-serif;
+  --pa-font-body: 'Commissioner', sans-serif;
+  --pa-font-label: 'Commissioner', sans-serif;
+  --pa-font-mono: 'Source Code Pro', monospace;
+
+  /* Type Scale */
+  --pa-text-display-size: 36px;
+  --pa-text-display-lh: 44px;
+  --pa-text-display-weight: 700;
+
+  --pa-text-headline-lg-size: 28px;
+  --pa-text-headline-lg-lh: 36px;
+  --pa-text-headline-lg-weight: 700;
+
+  --pa-text-headline-md-size: 22px;
+  --pa-text-headline-md-lh: 28px;
+  --pa-text-headline-md-weight: 600;
+
+  --pa-text-headline-sm-size: 18px;
+  --pa-text-headline-sm-lh: 24px;
+  --pa-text-headline-sm-weight: 600;
+
+  --pa-text-title-lg-size: 18px;
+  --pa-text-title-lg-lh: 24px;
+  --pa-text-title-lg-weight: 600;
+
+  --pa-text-title-md-size: 16px;
+  --pa-text-title-md-lh: 22px;
+  --pa-text-title-md-weight: 600;
+
+  --pa-text-body-lg-size: 15px;
+  --pa-text-body-lg-lh: 22px;
+
+  --pa-text-body-md-size: 14px;
+  --pa-text-body-md-lh: 20px;
+
+  --pa-text-body-sm-size: 13px;
+  --pa-text-body-sm-lh: 18px;
+
+  --pa-text-label-lg-size: 14px;
+  --pa-text-label-lg-lh: 20px;
+  --pa-text-label-lg-weight: 600;
+
+  --pa-text-label-md-size: 12px;
+  --pa-text-label-md-lh: 16px;
+  --pa-text-label-md-weight: 600;
+
+  --pa-text-label-sm-size: 11px;
+  --pa-text-label-sm-lh: 14px;
+  --pa-text-label-sm-weight: 600;
+
+  --pa-text-mono-size: 12px;
+  --pa-text-mono-lh: 16px;
+
+  /* Radii & Spacing */
+  --pa-radius-sm: 4px;
+  --pa-radius-default: 8px;
+  --pa-radius-md: 12px;
+  --pa-radius-lg: 16px;
+  --pa-radius-xl: 20px;
+
+  --pa-space-section: 24px;
+  --pa-space-page-margin: 24px;
+  --pa-duration-surface-enter: 200ms;
+}
+
+[data-portal='patient'] {
+  /* Brand & Semantic Colors */
+  --pa-primary: 15 41 66;                    /* #0F2942 */
+  --pa-on-primary: 255 255 255;              /* #FFFFFF */
+  --pa-primary-container: 209 228 255;       /* #D1E4FF */
+  --pa-on-primary-container: 1 29 53;        /* #011D35 */
+
+  --pa-secondary: 0 105 109;                 /* #00696D */
+  --pa-on-secondary: 255 255 255;            /* #FFFFFF */
+  --pa-secondary-container: 157 240 244;     /* #9DF0F4 */
+  --pa-on-secondary-container: 0 32 33;      /* #002021 */
+
+  --pa-tertiary: 95 65 27;                   /* #5F411B */
+  --pa-on-tertiary: 255 255 255;             /* #FFFFFF */
+  --pa-tertiary-container: 255 221 185;      /* #FFDDB9 */
+  --pa-on-tertiary-container: 43 23 0;       /* #2B1700 */
+
+  --pa-error: 185 28 28;                     /* #B91C1C */
+  --pa-on-error: 255 255 255;                /* #FFFFFF */
+  --pa-error-container: 255 218 214;         /* #FFDAD6 */
+  --pa-on-error-container: 65 0 2;           /* #410002 */
+
+  --pa-success: 0 109 48;                    /* #006D30 */
+  --pa-on-success: 255 255 255;              /* #FFFFFF */
+  --pa-success-container: 149 248 167;       /* #95F8A7 */
+  --pa-on-success-container: 0 33 10;        /* #00210A */
+
+  --pa-warning: 155 69 0;                    /* #9B4500 */
+  --pa-on-warning: 255 255 255;              /* #FFFFFF */
+  --pa-warning-container: 255 219 202;       /* #FFDBCA */
+  --pa-on-warning-container: 51 18 0;        /* #331200 */
+
+  --pa-teal-soft: 157 240 244;
+  --pa-on-teal-soft: 0 32 33;
+  --pa-navy-soft: 209 228 255;
+  --pa-on-navy-soft: 1 29 53;
+
+  /* Surfaces & Neutrals (Patient Cool-Blue Tinted Palette) */
+  --pa-background: 248 249 255;              /* #F8F9FF */
+  --pa-on-background: 11 28 48;              /* #0B1C30 */
+  --pa-surface: 248 249 255;                 /* #F8F9FF */
+  --pa-surface-dim: 203 219 245;             /* #CBDBF5 */
+  --pa-surface-bright: 255 255 255;          /* #FFFFFF */
+  --pa-surface-container-lowest: 255 255 255;/* #FFFFFF */
+  --pa-surface-container-low: 239 244 255;   /* #EFF4FF */
+  --pa-surface-container: 229 238 255;       /* #E5EEFF */
+  --pa-surface-container-high: 220 233 255;  /* #DCE9FF */
+  --pa-surface-container-highest: 211 228 254;/* #D3E4FE */
+  --pa-on-surface: 11 28 48;                 /* #0B1C30 */
+  --pa-surface-variant: 224 226 234;         /* #E0E2EA */
+  --pa-on-surface-variant: 67 71 77;         /* #43474D */
+  --pa-outline: 116 119 126;                 /* #74777E */
+  --pa-outline-variant: 195 198 206;         /* #C3C6CE */
+  --pa-inverse-surface: 33 49 69;            /* #213145 */
+  --pa-inverse-on-surface: 234 241 255;      /* #EAF1FF */
+  --pa-inverse-primary: 176 201 232;         /* #B0C9E8 */
+  --pa-shadow: 0 0 0;
+  --pa-scrim: 0 0 0;
+
+  /* Typography */
+  --pa-font-display: 'Poppins', sans-serif;
+  --pa-font-headline: 'Poppins', sans-serif;
+  --pa-font-title: 'Lato', sans-serif;
+  --pa-font-body: 'Lato', sans-serif;
+  --pa-font-label: 'Lato', sans-serif;
+  --pa-font-mono: 'Source Code Pro', monospace;
+
+  /* Type Scale (Larger accessible sizing for patients) */
+  --pa-text-display-size: 36px;
+  --pa-text-display-lh: 44px;
+  --pa-text-display-weight: 600;
+
+  --pa-text-headline-lg-size: 26px;
+  --pa-text-headline-lg-lh: 34px;
+  --pa-text-headline-lg-weight: 600;
+
+  --pa-text-headline-md-size: 22px;
+  --pa-text-headline-md-lh: 28px;
+  --pa-text-headline-md-weight: 600;
+
+  --pa-text-headline-sm-size: 20px;
+  --pa-text-headline-sm-lh: 28px;
+  --pa-text-headline-sm-weight: 700;
+
+  --pa-text-title-lg-size: 20px;
+  --pa-text-title-lg-lh: 28px;
+  --pa-text-title-lg-weight: 700;
+
+  --pa-text-title-md-size: 18px;
+  --pa-text-title-md-lh: 26px;
+  --pa-text-title-md-weight: 700;
+
+  --pa-text-body-lg-size: 17px;
+  --pa-text-body-lg-lh: 26px;
+
+  --pa-text-body-md-size: 16px;
+  --pa-text-body-md-lh: 24px;
+
+  --pa-text-body-sm-size: 14px;
+  --pa-text-body-sm-lh: 20px;
+
+  --pa-text-label-lg-size: 16px;
+  --pa-text-label-lg-lh: 22px;
+  --pa-text-label-lg-weight: 700;
+
+  --pa-text-label-md-size: 14px;
+  --pa-text-label-md-lh: 20px;
+  --pa-text-label-md-weight: 700;
+
+  --pa-text-label-sm-size: 12px;
+  --pa-text-label-sm-lh: 16px;
+  --pa-text-label-sm-weight: 700;
+
+  --pa-text-mono-size: 16px;
+  --pa-text-mono-lh: 24px;
+
+  /* Radii & Spacing */
+  --pa-radius-sm: 6px;
+  --pa-radius-default: 10px;
+  --pa-radius-md: 12px;
+  --pa-radius-lg: 16px;
+  --pa-radius-xl: 24px;
+
+  --pa-space-section: 40px;
+  --pa-space-page-margin: 20px;
+  --pa-duration-surface-enter: 220ms;
+}

@@ -1,0 +1,14 @@
+
+.env
+node_modules/
+
+storage/
+certs/
+*.pem
+*.key
+*.pfx
+*.bak
+*.bak.*
+*.sql
+*.log
+.env.*

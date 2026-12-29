@@ -1,0 +1,65 @@
+![PhysioApp — Exercise plans, guided sessions and progress](docs/images/physio.svg)
+
+PhysioApp connects the exercise plan a physiotherapist assigns with the sessions a patient completes at home. A doctor can review progress and adjust the plan for the next session.
+
+**Private development project** · [System architecture](docs/architecture.md) · [API map](#api-map) · [Local setup](#local-setup)
+
+## A treatment cycle
+
+1. **Plan** — The doctor selects a patient, chooses exercises and assigns sets, repetitions or duration and rest intervals.
+2. **Practise** — The patient opens the schedule and follows the exercise player through the assigned session.
+3. **Review** — The doctor checks recorded progress before updating the treatment plan.
+
+The [doctor workspace](frontend/src/pages/doctor), [patient portal](frontend/src/pages/patient) and [admin portal](frontend/src/pages/admin/AdminPortal.tsx) have separate UI entry points. The admin portal has its own API route group.
+
+## Technology
+
+![React, TypeScript, Vite, Node.js, Express and MySQL](https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,mysql&theme=dark)
+
+The client uses TypeScript and React components. The backend specifies Node.js 24.x and Express 5. Its dependencies include mysql2, the Supabase client, Multer, FFmpeg and FFprobe. The active database and media provider depend on configuration.
+
+## API map
+
+The [Express server](backend/server.js) registers these paths. Each route module defines the operations below its prefix.
+
+- **Access** — Both [auth](backend/routes/auth.js) and [patientAuth](backend/routes/patientAuth.js) mount at `/api/auth`. [Administration](backend/routes/admin.js) uses `/api/admin`.
+- **Care planning** — [Patients](backend/routes/patients.js) at `/api/patients`, [exercises](backend/routes/exercises.js) at `/api/exercises` and [treatment plans](backend/routes/treatmentPlans.js) at `/api/treatment-plans`.
+- **Sessions** — [Schedules](backend/routes/patientSchedule.js) and [patient progress](backend/routes/patientProgress.js) share `/api/patient`. [Doctor progress](backend/routes/doctorProgress.js) uses `/api/doctor`.
+- **Server checks** — `GET /` and `GET /api/health`.
+
+## Local setup
+
+Use a development database with synthetic records. The repository snapshot does not include a database schema or a verified bootstrap procedure. Obtain the compatible schema and development settings before starting the API.
+
+### Backend
+
+From the project root in PowerShell, use Node.js 24.x and the committed backend lockfile.
+
+```powershell
+Set-Location backend
+npm ci
+if (-not (Test-Path .env)) { Copy-Item env.example .env }
+```
+
+Fill in the local `.env` using the [configuration guide](docs/architecture.md#configuration). Remove unused optional entries if the code expects them to be absent. Keep real credentials out of the template. Run the following in the same terminal after configuration.
+
+```powershell
+npm start
+```
+
+Check `GET /api/health` on the configured port. Verify database connectivity separately before testing patient flows.
+
+### Frontend
+
+Open another terminal at the project root. List the scripts declared by the frontend package.
+
+```powershell
+Set-Location frontend
+npm run
+```
+
+Use the package manager indicated by the frontend lockfile. Check the [API client](frontend/src/services/api.ts) for the backend address and include the development origin in the server's allowed origins. Use the development script listed by the package.
+
+## Planned work
+
+Camera-assisted repetition counting and downloadable progress reports are proposed extensions. The architecture notes distinguish suggested infrastructure from the modules present in this project.
