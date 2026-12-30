@@ -27,17 +27,17 @@ The dashboard brings patient progress, recent activity and follow-up actions int
 
 ## Patient portal
 
-Patients can check today’s exercises, browse the schedule by date and review weekly or monthly completion. This test account has no assignments yet.
+The demo patient completed **2 of 3 exercises**. Home marks both finished sessions and keeps the third exercise available. The weekly view rounds the same result to **67%**.
 
 <p align="center">
-  <a href="docs/patient/login.webp"><img src="docs/patient/login.webp" width="30%" alt="Patient sign-in"></a>
-  &nbsp;
-  <a href="docs/patient/schedule.webp"><img src="docs/patient/schedule.webp" width="30%" alt="Daily exercise schedule"></a>
-  &nbsp;
-  <a href="docs/patient/progress.webp"><img src="docs/patient/progress.webp" width="30%" alt="Weekly exercise completion"></a>
+<a href="docs/patient/player.webp"><img src="docs/patient/player.webp" width="29%" alt="Neck turn video with a one-minute timer ready to start"></a>
+&nbsp;
+<a href="docs/patient/completion.webp"><img src="docs/patient/completion.webp" width="29%" alt="Knee Exercise Test 2 with one set complete and optional feedback"></a>
+&nbsp;
+<a href="docs/patient/home.webp"><img src="docs/patient/home.webp" width="29%" alt="Two completed exercises and one remaining on Home"></a>
 </p>
 
-[**Explore all four patient screens**](docs/patient-portal.md)
+[**Follow the patient session**](docs/patient-portal.md) · [Weekly progress](docs/patient/progress.webp)
 
 ## A treatment cycle
 
